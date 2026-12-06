@@ -1,3 +1,0 @@
-# Adjust the following line to point to the actual RangeV3 installation directory
-# It should point to the immediate parent of the "include" folder in Range v3 distribution
-set(RangeV3_ROOT <rangev3Path>)

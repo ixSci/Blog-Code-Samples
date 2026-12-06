@@ -1,14 +1,6 @@
 cmake_minimum_required(VERSION 4.5)
 project(JsonLogConverter VERSION 0.2 LANGUAGES CXX)
 
-if(EXISTS "${CMAKE_SOURCE_DIR}/LocalConfig.cmake")
-    include(LocalConfig.cmake)
-else()
-    message(FATAL_ERROR "LocalConfig.cmake file is absent. Please, copy and adjust the LocalConfig.cmake.template"
-        " file from the \"Instruments\" subfolder to the root folder and remove .template suffix from it")
-endif()
-list(APPEND CMAKE_MODULE_PATH "${CMAKE_SOURCE_DIR}/CMake/Modules")
-
 find_package(RangeV3 REQUIRED)
 
 add_compile_definitions(APP_VERSION="${PROJECT_VERSION}")

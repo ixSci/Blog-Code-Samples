@@ -2,3 +2,4 @@ bin
 *.TMP
 .idea
 .vs
+LocalConfig.cmake

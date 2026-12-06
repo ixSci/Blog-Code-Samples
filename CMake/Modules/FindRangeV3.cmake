@@ -1,0 +1,13 @@
+function(find_range_v3)
+    find_path(RangeV3_INCLUDE_DIR "range/v3/all.hpp")
+    include(FindPackageHandleStandardArgs)
+    find_package_handle_standard_args(RangeV3 DEFAULT_MSG RangeV3_INCLUDE_DIR)
+    if(RangeV3_FOUND)
+        add_library(RangeV3::headers INTERFACE IMPORTED)
+        target_include_directories(RangeV3::headers SYSTEM INTERFACE "${RangeV3_INCLUDE_DIR}")
+    endif()
+endfunction()
+
+if(NOT TARGET RangeV3::headers)
+    find_range_v3()
+endif()

@@ -2,4 +2,5 @@ bin
 *.TMP
 .idea
 .vs
-LocalConfig.cmake
+LocalConfig.json
+CMakeUserPresets.json

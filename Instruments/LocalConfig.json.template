@@ -1,0 +1,12 @@
+{
+  "version": 13,
+  "configurePresets": [
+    {
+      "name": "local-config",
+      "hidden": true,
+      "cacheVariables": {
+        "RangeV3_ROOT": "<set_to_include_folder_parent>"
+      }
+    }
+  ]
+}

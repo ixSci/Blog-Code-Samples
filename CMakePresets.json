@@ -1,21 +1,23 @@
 {
-  "version": 13,
+  "version": 12,
   "include": [
-    "LocalConfig.json"
+    "LocalConfig.json",
+    "bin/generators/ConanPresets.json"
   ],
   "configurePresets": [
     {
       "name": "common",
       "description": "Common preset to inherit by other presets.",
-      "inherits": "local-config",
+      "inherits": [
+        "local-config",
+        "conan-default"
+      ],
       "hidden": true,
-      "binaryDir": "${sourceDir}/bin/${presetName}",
       "architecture": {
         "value": "x64",
         "strategy": "external"
       },
       "cacheVariables": {
-        "CMAKE_MODULE_PATH": "${sourceDir}/CMake/Modules"
       }
     },
     {

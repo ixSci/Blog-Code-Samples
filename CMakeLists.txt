@@ -1,7 +1,7 @@
 cmake_minimum_required(VERSION 4.5)
 project(JsonLogConverter VERSION 0.2 LANGUAGES CXX)
 
-find_package(RangeV3 REQUIRED)
+find_package(CLI11 REQUIRED)
 
 add_compile_definitions(APP_VERSION="${PROJECT_VERSION}")
 
@@ -10,7 +10,7 @@ if(WIN32 AND (CMAKE_CXX_COMPILER_ID STREQUAL "GNU"))
 endif()
 
 add_executable(${PROJECT_NAME} Sources/Main.cpp)
-target_link_libraries(${PROJECT_NAME} ${ADDITIONAL_LIBS} RangeV3::headers)
+target_link_libraries(${PROJECT_NAME} ${ADDITIONAL_LIBS} CLI11::CLI11)
 
 set_property(TARGET ${PROJECT_NAME} PROPERTY CXX_STANDARD 23)
 set_property(DIRECTORY PROPERTY VS_STARTUP_PROJECT ${PROJECT_NAME})

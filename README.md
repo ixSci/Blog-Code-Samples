@@ -10,4 +10,11 @@ and will hardly be interesting to anyone besides my readers.
 * C++23 compiler.
 
 * [CMake](https://cmake.org) 4.5.
-* [Ranges-v3](https://ericniebler.github.io/range-v3/) on the filesystem.
+* [Conan 2](https://conan.io).
+
+The repo has a profile to build the project with MSVS2026, so for the next line you need it installed; to get the
+dependencies execute the following from the project root:
+
+```
+conan install -pr conan/profiles/vs26 --build missing
+```
